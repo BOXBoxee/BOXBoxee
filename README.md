@@ -1,1 +1,1 @@
-<img src="./dog-dance.gif" alt="Dancing Dog" width="250" />
+<img src="./dog-dance.gif" alt="Dancing Dog" width="500" />
