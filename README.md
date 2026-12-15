@@ -39,4 +39,3 @@
 
 [![Email](https://img.shields.io/badge/Email-teddytapforschool%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:teddytapforschool@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/teddytapiador)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/your-username)
