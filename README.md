@@ -27,8 +27,8 @@
 
 | Issuing Organization | Software & Focus Area | Proficiency / Status |
 | :--- | :--- | :--- |
-| ![Dassault Systèmes](https://img.shields.io/badge/Dassault_Systèmes-005386?style=flat-square&logo=dassaultsystemes&logoColor=white) | **SOLIDWORKS 3D Mechanical Design** | Intermediate |
-| ![Autodesk](https://img.shields.io/badge/Autodesk-0696D7?style=flat-square&logo=autodesk&logoColor=white) | **Fusion 360 CAD/CAM & 3D Modeling** | Intermediate |
+| ![Dassault Systèmes](https://img.shields.io/badge/Dassault_Systèmes-005386?style=flat-square&logo=dassaultsystemes&logoColor=white) | **SOLIDWORKS 3D Mechanical Design** | Intermediate (CSWP-SM Prep) |
+| ![Autodesk](https://img.shields.io/badge/Autodesk-0696D7?style=flat-square&logo=autodesk&logoColor=white) | **Fusion 360 CAD/CAM & 3D Modeling** | Intermediate (ACP Prep) |
 | ![MathWorks](https://img.shields.io/badge/MathWorks-0076A8?style=flat-square&logo=mathworks&logoColor=white) | **MATLAB — Data Analysis & Statistics** | Currently Learning |
 | **WCC North Manila** | **B.S. in Aeronautical Engineering** (Structural Mechanics & Calculus) | 4th Year |
 | **3D Printing Operations** | Custom Additive Manufacturing & Rapid Prototyping | Experienced / Active |
