@@ -28,13 +28,13 @@ Alongside hardware prototyping, I am learning **MATLAB** and **Python** for stat
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-Learning-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Learning-555555?style=for-the-badge&logo=python&logoColor=white&labelColor=3776AB)
+![MATLAB](https://img.shields.io/badge/MATLAB-Learning-555555?style=for-the-badge&logo=mathworks&logoColor=white&labelColor=0076A8)
 
 **CAD & Documentation**
 
-![SolidWorks](https://img.shields.io/badge/SolidWorks-Intermediate-E2231A?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
-![Autodesk Fusion 360](https://img.shields.io/badge/Fusion_360-Intermediate-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-Intermediate-555555?style=for-the-badge&logo=dassaultsystemes&logoColor=white&labelColor=E2231A)
+![Autodesk Fusion 360](https://img.shields.io/badge/Fusion_360-Intermediate-555555?style=for-the-badge&logo=autodesk&logoColor=white&labelColor=0696D7)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 
 **OS, Data & Version Control**
