@@ -23,12 +23,20 @@
 
 ---
 
-### Experience, Education & Training
+### Experience & Education
 
 | Issuing Organization | Software & Focus Area | Proficiency / Status |
 | :--- | :--- | :--- |
-| ![Dassault Systèmes](https://img.shields.io/badge/Dassault_Systèmes-005386?style=flat-square&logo=dassaultsystemes&logoColor=white) | **SOLIDWORKS 3D Mechanical Design** | Intermediate *(CSWA / CSWP Prep)* |
-| ![Autodesk](https://img.shields.io/badge/Autodesk-0696D7?style=flat-square&logo=autodesk&logoColor=white) | **Fusion 360 CAD/CAM & 3D Modeling** | Intermediate *(ACA / ACP Prep)* |
+| ![Dassault Systèmes](https://img.shields.io/badge/Dassault_Systèmes-005386?style=flat-square&logo=dassaultsystemes&logoColor=white) | **SOLIDWORKS 3D Mechanical Design** | Intermediate |
+| ![Autodesk](https://img.shields.io/badge/Autodesk-0696D7?style=flat-square&logo=autodesk&logoColor=white) | **Fusion 360 CAD/CAM & 3D Modeling** | Intermediate |
 | ![MathWorks](https://img.shields.io/badge/MathWorks-0076A8?style=flat-square&logo=mathworks&logoColor=white) | **MATLAB — Data Analysis & Statistics** | Currently Learning |
 | **WCC North Manila** | **B.S. in Aeronautical Engineering** (Structural Mechanics & Calculus) | 4th Year |
 | **3D Printing Operations** | Custom Additive Manufacturing & Rapid Prototyping | Experienced / Active |
+
+---
+
+### Connect With Me
+
+[![Email](https://img.shields.io/badge/Email-teddytapforschool%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:teddytapforschool@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-username)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/your-username)
