@@ -20,7 +20,7 @@
 
 Hi, I'm Teddy Tapiador, a 4th-year Aeronautical Engineering student at WCC North Manila.
 
-I have hands-on experience in product design, mechanical design, and prototyping—taking ideas from early concepts to functional, physical builds. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice. Test. Build. Experience!
+I have hands-on experience in product design, mechanical design, and prototyping—taking ideas from early concepts to functional, physical builds, and tend to scraped projects. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice. Curiosity. Test. Build. Experience!
 
 This GitHub is where I keep my projects, simulations, and design work organized.
 
@@ -49,11 +49,12 @@ This GitHub is where I keep my projects, simulations, and design work organized.
 
 ---
 
-### Featured Projects
+## Featured Projects
 
-| Project | What It Is | Built With |
+| Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[MATLAB Aeronautical Data Analysis](https://github.com/BOXBoxee/MATLAB-Data-Analysis)** | Telemetry outlier filtering, OLS regression, Monte Carlo drag polar uncertainty, and wing-spar modal FFT diagnostics | MATLAB |
+| [**MATLAB Aeronautical Data Analysis**](https://github.com/BOXBoxee/MATLAB-Data-Analysis) | Flight telemetry conditioning, Monte Carlo drag polar uncertainty, and wing-spar modal FFT diagnostics | `MATLAB` · `DSP` · `Statistics` |
+| [**6-DOF Quadcopter PID Simulation**](https://github.com/BOXBoxee/Python-Quadcopter-PID) | Rigid-body 6-DOF kinematics (ZYX Euler rotation) and cascaded position/attitude PID trajectory tracking | `Python` · `NumPy` · `Matplotlib` |
 
 ---
 
