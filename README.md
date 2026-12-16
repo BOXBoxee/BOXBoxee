@@ -18,7 +18,7 @@
 
 Hi, I'm Teddy Tapiador, a 4th-year Aeronautical Engineering student at WCC North Manila.
 
-I have hands-on experience in product design, mechanical design, and prototyping—taking ideas from early concepts to functional, physical builds (with plenty of scrapped prototypes along the way). A major part of my workflow revolves around additive manufacturing and rapid prototyping using **Bambu Lab** (FDM) and **Formlabs** (SLA) 3D printing systems. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice.
+I have hands-on experience in product design, mechanical design, and prototyping, taking ideas from early concepts to functional, physical builds (with plenty of scrapped prototypes along the way). A major part of my workflow revolves around additive manufacturing and rapid prototyping using **Bambu Lab** (FDM) and **Formlabs** (SLA) 3D printing systems. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice.
 
 Curiosity. Test. Build. Experience! This GitHub is where I keep my projects, simulations, and design work organized.
 
