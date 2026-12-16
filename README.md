@@ -16,11 +16,13 @@
 
 ---
 
-### About Me
+## About Me
 
-I am a 4th-year Aeronautical Engineering student at **WCC North Manila** with intermediate experience in parametric 3D CAD modeling and custom additive manufacturing. My hands-on work focuses on turning mechanical and aerodynamic concepts into accurate, functional 3D-printed parts.
+Hi, I'm Teddy Tapiador, a 4th-year Aeronautical Engineering student at WCC North Manila.
 
-Alongside hardware prototyping, I am learning **MATLAB** and **Python** for statistical data analysis, telemetry conditioning, and engineering simulations. I work across **Windows (with WSL2 Ubuntu)** and **macOS**, using **Git** for version control and **MySQL** for structured data management.
+I have hands-on experience in product design, mechanical design, and prototyping—taking ideas from early concepts to functional, physical builds. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice. Test. Build. Experience!
+
+This GitHub is where I keep my projects, simulations, and design work organized.
 
 ---
 
