@@ -14,30 +14,28 @@
 
 </div>
 
----
-
 ## About Me
 
 Hi, I'm Teddy Tapiador, a 4th-year Aeronautical Engineering student at WCC North Manila.
 
-I have hands-on experience in product design, mechanical design, and prototyping taking ideas from early concepts to functional, physical builds, and tend to scraped projects. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice. Curiosity. Test. Build. Experience!
+I have hands-on experience in product design, mechanical design, and prototyping—taking ideas from early concepts to functional, physical builds (with plenty of scrapped prototypes along the way). A major part of my workflow revolves around additive manufacturing and rapid prototyping using **Bambu Lab** (FDM) and **Formlabs** (SLA) 3D printing systems. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice.
 
-This GitHub is where I keep my projects, simulations, and design work organized.
+Curiosity. Test. Build. Experience! This GitHub is where I keep my projects, simulations, and design work organized.
 
----
+## Skills & Tools
 
-### Skills & Tools
+**CAD, 3D Printing & Documentation**
+
+![SolidWorks](https://img.shields.io/badge/SolidWorks-Intermediate-555555?style=for-the-badge&logo=dassaultsystemes&logoColor=white&labelColor=E2231A)
+![Autodesk Fusion 360](https://img.shields.io/badge/Fusion_360-Intermediate-555555?style=for-the-badge&logo=autodesk&logoColor=white&labelColor=0696D7)
+![Bambu Lab](https://img.shields.io/badge/Bambu_Lab-FDM_Printing-555555?style=for-the-badge&logo=bambulab&logoColor=white&labelColor=00AE42)
+![Formlabs](https://img.shields.io/badge/Formlabs-SLA_Printing-555555?style=for-the-badge&labelColor=1C1C1C)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-Learning-555555?style=for-the-badge&logo=python&logoColor=white&labelColor=3776AB)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Learning-555555?style=for-the-badge&logo=mathworks&logoColor=white&labelColor=0076A8)
-
-**CAD & Documentation**
-
-![SolidWorks](https://img.shields.io/badge/SolidWorks-Intermediate-555555?style=for-the-badge&logo=dassaultsystemes&logoColor=white&labelColor=E2231A)
-![Autodesk Fusion 360](https://img.shields.io/badge/Fusion_360-Intermediate-555555?style=for-the-badge&logo=autodesk&logoColor=white&labelColor=0696D7)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
 
 **OS, Data & Version Control**
 
@@ -47,8 +45,6 @@ This GitHub is where I keep my projects, simulations, and design work organized.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
----
-
 ## Featured Projects
 
 | Project | Focus | Stack |
@@ -56,9 +52,7 @@ This GitHub is where I keep my projects, simulations, and design work organized.
 | [**MATLAB Aeronautical Data Analysis**](https://github.com/BOXBoxee/MATLAB-Data-Analysis) | Flight telemetry conditioning, Monte Carlo drag polar uncertainty, and wing-spar modal FFT diagnostics | `MATLAB` · `DSP` · `Statistics` |
 | [**6-DOF Quadcopter PID Simulation**](https://github.com/BOXBoxee/Python-Quadcopter-PID) | Rigid-body 6-DOF kinematics (ZYX Euler rotation) and cascaded position/attitude PID trajectory tracking | `Python` · `NumPy` · `Matplotlib` |
 
----
-
-### Experience & Education
+## Experience & Education
 
 | Issuing Organization | Software & Focus Area | Proficiency / Status |
 | :--- | :--- | :--- |
@@ -66,4 +60,4 @@ This GitHub is where I keep my projects, simulations, and design work organized.
 | ![Autodesk](https://img.shields.io/badge/Autodesk-0696D7?style=flat-square&logo=autodesk&logoColor=white) | **Fusion 360 CAD/CAM & 3D Modeling** | Intermediate (ACP Prep) |
 | ![MathWorks](https://img.shields.io/badge/MathWorks-0076A8?style=flat-square&logo=mathworks&logoColor=white) | **MATLAB — Data Analysis & Statistics** | Currently Learning |
 | **WCC North Manila** | **B.S. in Aeronautical Engineering** | 4th Year |
-| **3D Printing Operations** | Custom Additive Manufacturing & Rapid Prototyping | Experienced / Active |
+| **3D Printing & Prototyping** | Custom Additive Manufacturing & Rapid Prototyping (**Bambu Lab** FDM, **Formlabs** SLA) | Experienced / Active |
