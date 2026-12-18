@@ -20,9 +20,7 @@ Hi, I'm Teddy Tapiador, a 4th-year Aeronautical Engineering student at WCC North
 
 I have hands-on experience in product design, mechanical design, and prototyping, taking ideas from early concepts to functional, physical builds (with plenty of scrapped prototypes along the way). A major part of my workflow revolves around additive manufacturing and rapid prototyping using **Bambu Lab** (FDM) and **Formlabs** (SLA) 3D printing systems. Alongside hardware and fabrication, I enjoy building engineering projects and coding simulations to test how things perform in practice.
 
-This GitHub is where I keep my projects, simulations, and design work organized.
-
-Curiosity. Test. Build. Experience. And Conquer! 
+Curiosity. Test. Build. Experience! This GitHub is where I keep my projects, simulations, and design work organized.
 
 ## Skills & Tools
 
@@ -57,6 +55,7 @@ Curiosity. Test. Build. Experience. And Conquer!
 | :--- | :--- | :--- |
 | [**MATLAB Aeronautical Data Analysis**](https://github.com/BOXBoxee/MATLAB-Data-Analysis) | Flight telemetry conditioning, Monte Carlo drag polar uncertainty, and wing-spar modal FFT diagnostics | `MATLAB` · `DSP` · `Statistics` |
 | [**6-DOF Quadcopter PID Simulation**](https://github.com/BOXBoxee/Python-Quadcopter-PID) | Modular 6-DOF flight dynamics, X-frame motor mixing, wind-gust rejection, and cascaded PID benchmarking | `Python` · `NumPy` · `Matplotlib` |
+| [**DIY Pen Plotter (scrap)**](https://github.com/BOXBoxee/DIY-Pen-Plotter-Scrap) | Scrap-built 2-axis belt plotter driven by a Raspberry Pi (Gemini prompt-to-G-code) and custom Arduino Uno firmware | `Arduino` · `Python` · `Raspberry Pi` |
 
 ## Experience & Education
 
