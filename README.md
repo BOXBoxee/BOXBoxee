@@ -18,11 +18,13 @@
 
 I'm a 4th-year Aeronautical Engineering student at WCC North Manila.
 
-I like designing parts and turning rough ideas into working prototypes (with plenty of failed and scrapped builds along the way). Most of my 3D printing and prototyping happens on Bambu Lab (FDM) and Formlabs (SLA) printers. I'm still learning how to code, so I build engineering projects and simulations on the side to see how things work instead of leaving them on paper.
+I like designing parts and turning rough ideas into working prototypes (with plenty of failed and scrapped builds along the way). Most of my 3D printing and prototyping happens on Bambu Lab and Formlabs printers. I'm still learning how to code, so I build engineering projects and simulations on the side to see how things work.
 
-Curiosity. Test. Build. Experience!
+Curiosity. Test. Build. Conquer!
 
-I use this GitHub to keep my projects, simulations, and design builds in one place as I learn. Hopefully something here helps if you're tinkering with similar stuff.
+
+
+I use this GitHub to store my projects, simulations, and design builds in one place as I learn. Hopefully something here helps if you're getting inspirated with similar stuff.
 
 ## Skills & tools
 
