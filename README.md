@@ -24,14 +24,14 @@ Curiosity. Test. Build. Conquer!
 
 
 
-I use this GitHub to store my projects, simulations, and design builds in one place as I learn. Hopefully something here helps if you're getting inspirated with similar stuff.
+I use this GitHub to store my projects, simulations, and design builds in one place as I learn. Hopefully something here helps for you to be inspired with similar stuff.
 
 ## Skills & tools
 
 **CAD & additive manufacturing**
 
-![SolidWorks](https://img.shields.io/badge/SolidWorks-Intermediate-555555?style=for-the-badge&logo=dassaultsystemes&logoColor=white&labelColor=E2231A)
-![Autodesk Fusion 360](https://img.shields.io/badge/Fusion_360-Intermediate-555555?style=for-the-badge&logo=autodesk&logoColor=white&labelColor=0696D7)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-CSWP-555555?style=for-the-badge&logo=dassaultsystemes&logoColor=white&labelColor=E2231A)
+![Autodesk Fusion 360](https://img.shields.io/badge/Fusion_360-ACA-555555?style=for-the-badge&logo=autodesk&logoColor=white&labelColor=0696D7)
 ![Bambu Lab](https://img.shields.io/badge/Bambu_Lab-FDM_Printing-555555?style=for-the-badge&logo=bambulab&logoColor=white&labelColor=00AE42)
 ![Formlabs](https://img.shields.io/badge/Formlabs-SLA_Printing-555555?style=for-the-badge&labelColor=1C1C1C)
 
