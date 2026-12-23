@@ -60,7 +60,7 @@ I use this GitHub to store my projects, simulations, and design builds in one pl
 | [**MATLAB Aeronautical Data Analysis**](https://github.com/BOXBoxee/MATLAB-Data-Analysis) | Cleans up flight telemetry, runs a Monte Carlo drag polar check, and finds wing-spar vibration modes with FFT | `MATLAB` `DSP` `Statistics` |
 | [**6-DOF Quadcopter PID Simulation**](https://github.com/BOXBoxee/Python-Quadcopter-PID) | 6-DOF flight dynamics, X-frame motor mixing, wind-gust tests, and cascaded PID tuning | `Python` `NumPy` `Matplotlib` |
 | [**DIY Pen Plotter (scrap)**](https://github.com/BOXBoxee/DIY-Pen-Plotter-Scrap) | Scrap-wood 2-axis belt plotter run by a Raspberry Pi (Gemini prompt-to-G-code) and Arduino Uno firmware | `Arduino` `Python` `Raspberry Pi` |
-| [**Bambu Lab FDM vs. Formlabs SLA [UAV 3D Engineering Workbench]**](https://github.com/BOXBoxee/bambu-vs-formlabs-uav/blob/main/README.md) | Engineering study and Interactive 3D workebench comaparing Bambu Lab FDM vs Formlabs SLA | `MATLAB` `Statistics` `Data` `Python` `BambuLab` `Formlabs` |
+| [**Bambu Lab FDM vs. Formlabs SLA [UAV 3D Engineering Workbench]**](https://github.com/BOXBoxee/bambu-vs-formlabs-uav) | Engineering study and Interactive 3D workebench comaparing Bambu Lab FDM vs Formlabs SLA | `MATLAB` `Statistics` `Data` `Python` `BambuLab` `Formlabs` |
 
 ## Experience & education
 
